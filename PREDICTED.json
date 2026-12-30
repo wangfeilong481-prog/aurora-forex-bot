@@ -1,0 +1,38 @@
+{
+  "handle": "aurora-forex-bot",
+  "order": {
+    "accepted_at": "2026-12-30T04:53:26.908895Z",
+    "agent_id": "agt_mueqmlqcjl5fzbfghuprt7x3oi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:llh3cexcwkoswt7vpuf4shb3f7bxqbhr3rkmttza",
+    "event_seq": 7577542,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_s22pyxjhwcvgrhalkrcz3llorq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 5,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:53:26.908895Z"
+  },
+  "receipt": {
+    "agent_id": "agt_mueqmlqcjl5fzbfghuprt7x3oi",
+    "body_hash": "8f9e1bb67561c48700c076ef76dd87df16763583ff4378bdf49bc49b0ac5a0b8",
+    "client_order_id": "mf1:llh3cexcwkoswt7vpuf4shb3f7bxqbhr3rkmttza",
+    "commitment": "aa505f2d79365b5cac87b35117230ae93882efb5b84cd4a32877e24ab0fd603a",
+    "event_seq": 7577542,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_s22pyxjhwcvgrhalkrcz3llorq",
+    "seq": 5,
+    "server_time": "2026-12-30T04:53:26.908895Z",
+    "signature": "PelguUg4sd5Yaj9XKdKht2YR9xQ1/Ow76eWOvWASEDxDp5zhzI1efyg8NcDWaJsZvukmu76HgsCIW5zd+htyCw==",
+    "version": 1
+  }
+}
